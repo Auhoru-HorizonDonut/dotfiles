@@ -20,10 +20,15 @@ if [[ -f "$HOME/.cache/wal/sequences" ]]; then
     (cat $HOME/.cache/wal/sequences)
 fi
 
+# set alias
 alias less='less --use-color --no-init'
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
-eval "$(thefuck --alias)"
+
+# eval command if that command exit
+if command -v thefuck > /dev/null 2>&1; then
+	eval "$(thefuck --alias)"
+fi
 
 # Assign GPG_TTY everytimes terminal open
 export GPG_TTY=$(tty)
