@@ -14,9 +14,15 @@ if [[ $- != *i* ]] ; then
 	return
 fi
 
-
 # Put your fun stuff here.
+PS1='[\u@\h \W]\$ '
+if [[ -f "$HOME/.cache/wal/sequences" ]]; then
+    (cat $HOME/.cache/wal/sequences)
+fi
+
 alias less='less --use-color --no-init'
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
 eval "$(thefuck --alias)"
 
 # Assign GPG_TTY everytimes terminal open
