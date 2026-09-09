@@ -26,10 +26,13 @@ alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 
 # eval command if that command exit
-if command -v thefuck > /dev/null 2>&1; then
+if hash thefuck 2>/dev/null; then
 	eval "$(thefuck --alias)"
 fi
 
 # Assign GPG_TTY everytimes terminal open
 export GPG_TTY=$(tty)
 
+if hash nyaofetch 2>/dev/null; then
+	nyaofetch
+fi
