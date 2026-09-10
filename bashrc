@@ -15,7 +15,6 @@ if [[ $- != *i* ]] ; then
 fi
 
 # Put your fun stuff here.
-PS1='[\u@\h \w]\$ '
 if [[ -f "$HOME/.cache/wal/sequences" ]]; then
     (cat $HOME/.cache/wal/sequences)
 fi
