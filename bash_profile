@@ -40,5 +40,9 @@ fi
 clear
 
 # Fetch system info
-fastfetch
+if hash nyaofetch 2>/dev/null; then
+	nyaofetch
+else
+	fastfetch
+fi
 
