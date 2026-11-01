@@ -66,7 +66,7 @@ main()
 	setupmonitor
 
 	# Set background
-	bg_changer &
+	wallpaperctl &
 
 	# Run wm preflight start up
 	preflightstartup
