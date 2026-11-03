@@ -66,7 +66,14 @@ main()
 	setupmonitor
 
 	# Set background
-	wallpaperctl &
+	if hash wallpaperctl 2>/dev/null; then
+		wallpaperctl &
+	else if hash bg_changer 2>/dev/null; then
+		bg_changer &
+	else
+		# Fall back to absolute path of background setter script
+		/home/horizon/utility/background.sh
+	fi
 
 	# Run wm preflight start up
 	preflightstartup
