@@ -66,9 +66,10 @@ main()
 	setupmonitor
 
 	# Set background
-	if hash wallpaperctl 2>/dev/null; then
-		wallpaperctl &
-	else if hash bg_changer 2>/dev/null; then
+	bg_changer &
+	if hash wpp 2>/dev/null; then
+		wpp &
+	elif hash bg_changer 2>/dev/null; then
 		bg_changer &
 	else
 		# Fall back to absolute path of background setter script
