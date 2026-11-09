@@ -66,7 +66,6 @@ main()
 	setupmonitor
 
 	# Set background
-	bg_changer &
 	if hash wpp 2>/dev/null; then
 		wpp &
 	elif hash bg_changer 2>/dev/null; then
