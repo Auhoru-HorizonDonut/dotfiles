@@ -35,3 +35,13 @@ export GPG_TTY=$(tty)
 if hash nyaofetch 2>/dev/null; then
 	nyaofetch
 fi
+
+# Useful function
+powerdown(){
+	for i in {0..60}; do
+		echo "powerdown in $(( 60 - i ))"
+		sleep 1
+	done
+
+	loginctl poweroff
+}
