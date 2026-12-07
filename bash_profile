@@ -19,11 +19,6 @@ if [[ ":$PATH:" != *":$HOME/.local/bin:"* ]]; then
 	export PATH="$HOME/.local/bin:$HOME/.local/sbin:$PATH"
 fi
 
-# Add webots path into PATH
-#if [ -z "$WEBOTS_HOME" ]; then
-#	export WEBOTS_HOME="$HOME/.local/webots"
-#fi
-
 # Add podman as container manager
 if [ -z "$DBX_CONTAINER_MANAGER" ]; then
 	export DBX_CONTAINER_MANAGER=podman
@@ -33,11 +28,6 @@ fi
 if [ -z "$TEXMFPATH" ]; then
 	export TEXMFPATH="$HOME/.local/share/texmf"
 fi
-
-# # Set python library path to point to a custom one"
-# if [ -z "$PYTHONPATH" ]; then
-# 	export PYTHONPATH="$HOME/.local/pylib/lib/python3.14/site-packages"
-# fi
 
 # Clear screen
 clear
