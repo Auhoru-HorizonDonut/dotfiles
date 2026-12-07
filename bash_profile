@@ -6,6 +6,9 @@ if [[ -f ~/.bashrc ]] ; then
 	. ~/.bashrc
 fi
 
+# Configure environment variable
+export LESS="--no-init $LESS"
+
 # Set xdg runtime dir
 if test -z "$XDG_RUNTIME_DIR"; then
 	export $XDG_RUNTIME_DIR=$(mktemp -d /tmp/$(id -u)-runtime-dir.XXX)
