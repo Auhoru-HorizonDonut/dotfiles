@@ -20,7 +20,7 @@ if [[ -f "$HOME/.cache/wal/sequences" ]]; then
 fi
 
 # set alias
-alias less='less --use-color --no-init'
+alias less='less --use-color'
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 
