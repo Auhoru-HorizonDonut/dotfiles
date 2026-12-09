@@ -33,7 +33,8 @@ setupmonitor()
 {
 	xrandr --output eDP-1 --auto
 	if xrandr | grep "HDMI-1 connected"; then
-		xrandr --output HDMI-1 --mode 1920x1080 --left-of eDP-1 --primary
+		xrandr --output HDMI-1 --mode 1920x1080 --left-of eDP-1
+		xrandr --output eDP-1 --primary
 		xrandr --output HDMI-1 --set audio off
 	else
 		xrandr --output eDP-1 --primary --output HDMI-1 --auto
